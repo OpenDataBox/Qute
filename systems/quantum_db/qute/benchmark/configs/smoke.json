@@ -1,0 +1,12 @@
+{
+  "seed": 7,
+  "dataset_size": 256,
+  "warm_repetitions": 3,
+  "repetitions": 1,
+  "max_batch_size": 8,
+  "backend": {
+    "type": "ideal",
+    "max_qubits": 32,
+    "max_depth": 500
+  }
+}

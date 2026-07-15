@@ -1,0 +1,16 @@
+{
+  "num_sites": 16,
+  "phys_dim": 8,
+  "chi_max": 32,
+  "keep_ratio": 0.25,
+  "sample_num_for_fidelity": 64,
+  "quantum": {
+    "backend_name": "qpanda3-cloud-noise-sim",
+    "hardware_profile": "config/wukong_180_hardware.json",
+    "api_base": "",
+    "api_token_env": "ORIGINQC_API_KEY",
+    "timeout_sec": 20,
+    "shots": 512,
+    "allow_local_fallback": true
+  }
+}

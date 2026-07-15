@@ -1,0 +1,25 @@
+# Python/editor/local state
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.sqlite3
+*.log
+*.sock
+
+# Generated experiment outputs and large local datasets
+results/
+outputs/
+artifacts/
+train-test-data/
+systems/quantum_db/outputs/
+systems/quantum_db/results/
+systems/quantum_db/artifacts/
+
+# Native build products
+*.o
+*.dylib
+*.so
