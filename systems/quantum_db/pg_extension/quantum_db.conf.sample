@@ -1,0 +1,8 @@
+# Required so every PostgreSQL backend installs the Quantum DB planner hook.
+shared_preload_libraries = 'quantum_db'
+
+# Local sidecar endpoint. Keep the socket directory accessible only to the
+# PostgreSQL service account and the Quantum DB sidecar account.
+quantum_db.socket_path = '/tmp/qdb.sock'
+quantum_db.timeout_ms = 30000
+quantum_db.enable = on

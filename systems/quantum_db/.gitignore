@@ -1,0 +1,44 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets and local runtime state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite3
+*.sqlite3-*
+*.sock
+*.pid
+*.log
+
+# Native PostgreSQL build outputs
+pg_extension/*.o
+pg_extension/*.dylib
+pg_extension/*.so
+pg_extension/*.bc
+pg_extension/regression.diffs
+
+# Generated reports and local outputs
+/outputs/*
+!/outputs/.gitkeep
+/results/*
+!/results/.gitkeep
+/artifacts/*
+!/artifacts/README.md
+
+# Large local corpus and historical duplicate
+/train-test-data/
+/storage-main 2/
+pyqpanda3_docs.json

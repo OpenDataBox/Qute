@@ -1,0 +1,14 @@
+{
+  "seed": 7,
+  "dataset_size": 2000,
+  "warm_repetitions": 4,
+  "repetitions": 5,
+  "max_batch_size": 8,
+  "backend": {
+    "type": "noisy",
+    "depolarizing_probability": 0.01,
+    "max_qubits": 32,
+    "max_depth": 500,
+    "available": true
+  }
+}

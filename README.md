@@ -171,6 +171,21 @@ Reproducibility checklist:
 3. Use the same backend (`origin_wukong`).
 4. Archive the merged JSON report as the analysis source of truth.
 
+## PostgreSQL Quantum DB integration
+
+The PostgreSQL-authoritative sidecar, TN/Qute execution contracts, PGXS extension, and large-scale benchmarks live in
+[`systems/quantum_db/`](systems/quantum_db/). Its README is the canonical operating guide for this subsystem:
+
+```bash
+cd systems/quantum_db
+python3 -m unittest discover -s tests -v
+python3 scripts/qdb_e2e_smoke.py
+```
+
+The integration preserves this repository's original Grover experiment at the top level. It adds a separate
+`PostgreSQL → sidecar → TN/Qute/Grover → PostgreSQL recheck` path and does not commit API keys, SQLite state, native
+build products, or generated reports.
+
 ## Notes
 
 - Wall time includes cloud submission, compilation or mapping, queueing, execution, and result retrieval.

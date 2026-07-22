@@ -1,0 +1,10 @@
+{
+  "socket_path": "/tmp/qdb.sock",
+  "state_path": "outputs/qdb_jobs.sqlite3",
+  "backend_name": "qpanda3-sim",
+  "qcloud_backend_name": "WK_C180",
+  "num_qubits": 180,
+  "max_circuit_depth": 500,
+  "workers": 2,
+  "api_token_env": "ORIGINQC_API_KEY"
+}
